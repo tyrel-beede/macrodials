@@ -13,8 +13,6 @@ description: "Bulls, Bears, and the Pigs for December 5, 2026: CoreWeave's GPU l
 
 *A junk-rated neocloud borrowed $4.3 billion at about 7.2 percent on a $10 billion book, and the dashboard's bust weight halved on the silence — while the ten-year crossed 5 percent, payrolls went negative, and the two things that would have confirmed the bears were reported in words no dial yet carries.*
 
-*A junk-rated neocloud borrowed $4.3 billion at about 7.2 percent on a $10 billion book, and the dashboard's bust weight halved on the silence — while the ten-year crossed 5 percent, payrolls went negative, and the two things that would have confirmed the bears were reported in words no dial yet carries.*
-
 <!-- more -->
 
 Column of December 5, 2026 · built from the `/macro-dials` run of 2026-12-05T06:11 MT (run folder `dials/runs/2026-12-05T0611-dials`, status partial: the ICI combined fund-flow series is carried from November 18 and the H.8 bank-credit series from November 25; the Flow Show was read through relays; the term premium and GPU rental prices on a tracker were not measured; the options surfaces are stale at November 19, so no implied move was written into the Broadcom fork; Oracle's report date is still unverified). The oil and Iran readings come from the standoff run written the same morning.
